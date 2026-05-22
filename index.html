@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index</title>
+
+  <style>
+    body {
+      background: #f5f7fb;
+    }
+
+    /* Navbar */
+    .navbar {
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      background: rgba(255,255,255,0.9) !important;
+      backdrop-filter: blur(10px);
+    }
+
+    /* Brand */
+    .navbar-brand {
+      color: #6c63ff !important;
+      font-size: 24px;
+      letter-spacing: 1px;
+      transition: 0.3s;
+    }
+
+    .navbar-brand:hover {
+      color: #4f46e5 !important;
+    }
+
+    /* Nav Links */
+    .navbar-nav .nav-link {
+      color: #333 !important;
+      font-weight: 500;
+      margin: 0 10px;
+      position: relative;
+      transition: 0.3s;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #6c63ff !important;
+    }
+
+    /* Underline animation */
+    .navbar-nav .nav-link::after {
+      content: "";
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      background: #6c63ff;
+      left: 0;
+      bottom: -4px;
+      transition: 0.3s;
+    }
+
+    .navbar-nav .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Active link */
+    .navbar-nav .nav-link.active {
+      color: #6c63ff !important;
+      font-weight: 600;
+    }
+
+    /* Carousel */
+    .carousel-item img {
+      height: 520px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    /* Cards */
+    .card {
+      border: none;
+      border-radius: 14px;
+      transition: 0.3s ease;
+      box-shadow: 0 3px 12px #f5ad2614;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .card:active {
+      background-color: #dbeafe;
+      transform: scale(0.98);
+    }
+
+    .card.selected {
+      background-color: #c7f9cc !important;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">Canva</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="about.html">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="product.html">Products</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+
+      </ul>
+
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search"/>
+        <button class="btn btn-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Carousel -->
+<div id="carouselExampleCaptions" class="carousel slide mt-2">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="img77.webp" class="d-block w-100">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Welcome to Our Website</h5>
+        <p>Discover creative designs and modern layouts.</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="img88.webp" class="d-block w-100">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Build with Confidence</h5>
+        <p>Create responsive websites easily.</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="img99.webp" class="d-block w-100">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Grow Your Ideas</h5>
+        <p>Turn creativity into reality.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Cards -->
+<div class="container text-center mt-5">
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card p-3">
+        <img src="img74.webp">
+        <div class="card-body">
+          <h5 class="card-title">Noise Buds Mini </h5>
+          <p class="card-text">Wireless Earbuds with Active Noise Cancellation</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-3">
+        <img src="img75.webp">
+        <div class="card-body">
+          <h5 class="card-title">Noise Buds Mini </h5>
+          <p class="card-text">Wireless Earbuds with Active Noise Cancellation</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4">
+      <div class="card p-3">
+        <img src="img76.webp">
+        <div class="card-body">
+          <h5 class="card-title">Noise Buds Mini </h5>
+          <p class="card-text">Wireless Earbuds with Active Noise Cancellation</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container text-center mt-5">
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card p-3">
+        <img src="img70.webp">
+        <div class="card-body">
+          <h5 class="card-title">Noise Buds Mini </h5>
+          <p class="card-text">Wireless Earbuds with Active Noise Cancellation</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-3">
+        <img src="img71.webp">
+        <div class="card-body">
+          <h5 class="card-title">Samsung Galaxy S25 </h5>
+          <p class="card-text">Samsung Galaxy S25 5G (Silver Shadow, 128 GB) (12 GB RAM)</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-3">
+        <img src="img72.webp">
+        <div class="card-body">
+          <h5 class="card-title">adidas QUID-PRO </h5>
+          <p class="card-text">Running Shoes For Men (Black , 10)</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-md-4">
+      <div class="card p-3">
+        <img src="img73.webp">
+        <div class="card-body">
+          <h5 class="card-title">adidas QUID-PRO </h5>
+          <p class="card-text">Running Shoes For Men (Black , 10)</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-light mt-5">
+  <div class="container py-4 text-center">
+    
+    <h5 class="fw-bold">Canva Website</h5>
+    
+    <p>
+      This website is built using Bootstrap to demonstrate responsive design,
+      modern layout techniques, and easy customization.
+    </p>
+
+    <div>
+      <a href="about.html" class="text-light me-3 text-decoration-none">About</a>
+      <a href="contact.html" class="text-light me-3 text-decoration-none">Contact</a>
+      <a href="#" class="text-light text-decoration-none">Privacy Policy</a>
+    </div>
+
+    <hr class="border-light">
+
+    <p class="mb-0">&copy; 2026 Canva Website. All rights reserved.</p>
+
+  </div>
+</footer>
+
+</body>
+</html>
